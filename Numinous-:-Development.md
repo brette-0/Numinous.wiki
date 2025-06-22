@@ -1,5 +1,0 @@
-For those wondering how to use the Numinous assembler to build NES ROMs or FDS Disks, please visit [Numinous Home](https://www.google.com).
-The wiki is for information on developing Numinous. If you believe you have encountered an issue in Numinous, ensure you have read the tutorial and are fully educated in its behaviors, if you still are certain that you are correct feel free to download the source project file and build under DEBUG. Building with DEBUG mode enabled will ensure that you get additional debugging information from Numinous, as well as the standard debugging tools part of your Visual Studio installation.
-
-If you wish to add support for a mapper, there is a tutorial on how to efficiently to do that [here](https://www.google.com). Alternatively you can submit a request for a mapper to be supported by submitting a PR asking politely - ensure for either of these routes you use the mapper tag. Numinous will only add mappers that have sufficient documentation on [the nesdev wiki](https://www.nesdev.org/wiki/Mapper).
-
