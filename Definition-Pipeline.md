@@ -26,5 +26,25 @@ const u8[] MyTable {
    table_contents
 }
 ```
+or
+```
+jsr MyProc
+
+proc MyProc {
+    // code
+    rts
+}
+```
+or
+```
+jsr MyProc.MyInner
+
+proc MyProc {
+   MyInner:
+      // code
+      rts
+   rts
+}
+```
 
 <Add more later>
