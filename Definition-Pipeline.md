@@ -9,6 +9,10 @@ const u8 foo         // declaration of rodata
 u8 foo[]             // declaration of length unspecified array of runtime type in memory
 int foo[][2]         // declaration of higher dimension array with lengths specified where required
 const u8 foo[]       // rodata array
+foo = 3              // redefinition of non-constant
+foo += 1             // mutation of non-constant
+
+foo:                 // label declaration (component of non-uniform runtime structs)
 ```
 
 Constants must be defined when declared as their type cannot change, to set a constant to null simply use `const type alias = null`. Variables that are defined with `type alias` without a definition are automatically defined as `null`. The Evaluation algorithm will convert all non-constant members to constant clones of the member to ensure chronological consistency with lazy definition resolve. Since the only permitted undefined members are constant integers we can check for any object related issues ahead of time.
