@@ -1,6 +1,7 @@
 Members are static typed objects with case sensitive aliases. When declaring a runtime variable, we declare a struct containing endian, width and index values for the scripting language. Only constant integers may be lazily defined as lazy definitions must be a result of runtime environment location, therefore they must be `RODATA` pointers.
 
-Typical declaration can look like ```c
+Typical declaration can look like 
+```c
 int foo              // declaration of null containing assemble time int 'scripting variable' object
 const int foo = 2    // declaration & definition of an assemble time int 'scripting constant' object
 u8 foo               // reservation of memory with assemble time struct
